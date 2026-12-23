@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "اركب ايه",
+    "slug": "erkab-eh",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#065F46"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.erkabeh.cairo",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "نحتاج موقعك لتحديد أقرب محطة مترو أو موقف مواصلات ليك."
+      }
+    },
+    "android": {
+      "package": "com.erkabeh.cairo",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#065F46"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "extra": {
+      "supportsRTL": true
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "نحتاج موقعك لتحديد أقرب محطة مترو أو موقف مواصلات ليك."
+        }
+      ]
+    ]
+  }
+}
